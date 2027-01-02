@@ -1,0 +1,4 @@
+[tool.pytest.ini_options]
+# Each solution file holds its own tests, so collect files named like 0001_two_sum.py.
+python_files = ["[0-9][0-9][0-9][0-9]_*.py"]
+addopts = "--import-mode=importlib"
