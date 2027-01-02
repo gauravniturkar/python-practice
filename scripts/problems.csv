@@ -1,0 +1,232 @@
+number,title,slug,difficulty,folder,pattern
+1929,Concatenation of Array,concatenation-of-array,Easy,01-arrays,Build an array by index
+1480,Running Sum of 1d Array,running-sum-of-1d-array,Easy,01-arrays,Accumulate in place
+485,Max Consecutive Ones,max-consecutive-ones,Easy,01-arrays,Running counter with reset
+26,Remove Duplicates from Sorted Array,remove-duplicates-from-sorted-array,Easy,01-arrays,Read and write pointers
+121,Best Time to Buy and Sell Stock,best-time-to-buy-and-sell-stock,Easy,01-arrays,Track the minimum so far
+169,Majority Element,majority-element,Easy,01-arrays,Boyer-Moore voting
+189,Rotate Array,rotate-array,Medium,01-arrays,Triple reverse
+53,Maximum Subarray,maximum-subarray,Medium,01-arrays,Kadane's algorithm
+31,Next Permutation,next-permutation,Medium,01-arrays,"Find the pivot, swap, reverse the suffix"
+41,First Missing Positive,first-missing-positive,Hard,01-arrays,Use the array as its own hash (cyclic sort)
+344,Reverse String,reverse-string,Easy,02-strings,Swap from both ends
+14,Longest Common Prefix,longest-common-prefix,Easy,02-strings,Compare character by character
+58,Length of Last Word,length-of-last-word,Easy,02-strings,Scan from the end
+28,Find the Index of the First Occurrence in a String,find-the-index-of-the-first-occurrence-in-a-string,Easy,02-strings,"Substring search, then KMP"
+151,Reverse Words in a String,reverse-words-in-a-string,Medium,02-strings,"Split, reverse, join"
+8,String to Integer (atoi),string-to-integer-atoi,Medium,02-strings,Careful parsing and edge cases
+5,Longest Palindromic Substring,longest-palindromic-substring,Medium,02-strings,Expand around the centre
+68,Text Justification,text-justification,Hard,02-strings,Simulation with precise formatting
+217,Contains Duplicate,contains-duplicate,Easy,03-hashing,Hash set membership
+1,Two Sum,two-sum,Easy,03-hashing,Store the complement in a map
+242,Valid Anagram,valid-anagram,Easy,03-hashing,Frequency count
+383,Ransom Note,ransom-note,Easy,03-hashing,Compare two frequency maps
+205,Isomorphic Strings,isomorphic-strings,Easy,03-hashing,Two-way mapping
+49,Group Anagrams,group-anagrams,Medium,03-hashing,Canonical key for grouping
+347,Top K Frequent Elements,top-k-frequent-elements,Medium,03-hashing,"Count, then bucket sort"
+128,Longest Consecutive Sequence,longest-consecutive-sequence,Medium,03-hashing,"Set, start only at sequence heads"
+36,Valid Sudoku,valid-sudoku,Medium,03-hashing,"Sets for rows, columns and boxes"
+125,Valid Palindrome,valid-palindrome,Easy,04-two-pointers,"Move inwards, skipping non-letters"
+283,Move Zeroes,move-zeroes,Easy,04-two-pointers,Slow and fast pointers
+88,Merge Sorted Array,merge-sorted-array,Easy,04-two-pointers,Fill from the back
+977,Squares of a Sorted Array,squares-of-a-sorted-array,Easy,04-two-pointers,Largest values sit at the ends
+167,Two Sum II - Input Array Is Sorted,two-sum-ii-input-array-is-sorted,Medium,04-two-pointers,Opposite ends on sorted data
+15,3Sum,3sum,Medium,04-two-pointers,"Sort, fix one, two-pointer the rest"
+75,Sort Colors,sort-colors,Medium,04-two-pointers,Dutch national flag
+11,Container With Most Water,container-with-most-water,Medium,04-two-pointers,Move the shorter side
+42,Trapping Rain Water,trapping-rain-water,Hard,04-two-pointers,Left and right maximums
+643,Maximum Average Subarray I,maximum-average-subarray-i,Easy,05-sliding-window,Fixed-size window
+219,Contains Duplicate II,contains-duplicate-ii,Easy,05-sliding-window,Window as a set of size k
+3,Longest Substring Without Repeating Characters,longest-substring-without-repeating-characters,Medium,05-sliding-window,Variable window with a map
+209,Minimum Size Subarray Sum,minimum-size-subarray-sum,Medium,05-sliding-window,Shrink while the window is valid
+424,Longest Repeating Character Replacement,longest-repeating-character-replacement,Medium,05-sliding-window,Window length minus the top count
+567,Permutation in String,permutation-in-string,Medium,05-sliding-window,Fixed window with matching counts
+904,Fruit Into Baskets,fruit-into-baskets,Medium,05-sliding-window,At most k distinct values
+76,Minimum Window Substring,minimum-window-substring,Hard,05-sliding-window,Need and have counters
+239,Sliding Window Maximum,sliding-window-maximum,Hard,05-sliding-window,Monotonic deque
+303,Range Sum Query - Immutable,range-sum-query-immutable,Easy,06-prefix-sum,Precompute prefix sums
+724,Find Pivot Index,find-pivot-index,Easy,06-prefix-sum,Left sum against the total
+238,Product of Array Except Self,product-of-array-except-self,Medium,06-prefix-sum,Prefix and suffix products
+560,Subarray Sum Equals K,subarray-sum-equals-k,Medium,06-prefix-sum,Prefix sum with a hash map
+525,Contiguous Array,contiguous-array,Medium,06-prefix-sum,Treat 0 as -1
+974,Subarray Sums Divisible by K,subarray-sums-divisible-by-k,Medium,06-prefix-sum,Prefix remainders
+304,Range Sum Query 2D - Immutable,range-sum-query-2d-immutable,Medium,06-prefix-sum,2D prefix sums
+704,Binary Search,binary-search,Easy,07-binary-search,The base template
+35,Search Insert Position,search-insert-position,Easy,07-binary-search,Lower bound
+278,First Bad Version,first-bad-version,Easy,07-binary-search,First true in a monotonic range
+34,Find First and Last Position of Element in Sorted Array,find-first-and-last-position-of-element-in-sorted-array,Medium,07-binary-search,Lower and upper bound
+74,Search a 2D Matrix,search-a-2d-matrix,Medium,07-binary-search,Treat the matrix as one sorted array
+153,Find Minimum in Rotated Sorted Array,find-minimum-in-rotated-sorted-array,Medium,07-binary-search,Compare mid with the right end
+33,Search in Rotated Sorted Array,search-in-rotated-sorted-array,Medium,07-binary-search,Decide which half is sorted
+162,Find Peak Element,find-peak-element,Medium,07-binary-search,Follow the rising slope
+875,Koko Eating Bananas,koko-eating-bananas,Medium,07-binary-search,Binary search on the answer
+1011,Capacity To Ship Packages Within D Days,capacity-to-ship-packages-within-d-days,Medium,07-binary-search,Search on the answer with a feasibility check
+4,Median of Two Sorted Arrays,median-of-two-sorted-arrays,Hard,07-binary-search,Partition both arrays
+867,Transpose Matrix,transpose-matrix,Easy,08-matrix,Row and column swap
+54,Spiral Matrix,spiral-matrix,Medium,08-matrix,Shrink four boundaries
+48,Rotate Image,rotate-image,Medium,08-matrix,"Transpose, then reverse rows"
+73,Set Matrix Zeroes,set-matrix-zeroes,Medium,08-matrix,First row and column as markers
+289,Game of Life,game-of-life,Medium,08-matrix,Encode old and new state together
+20,Valid Parentheses,valid-parentheses,Easy,09-stack-and-queue,Stack matching
+232,Implement Queue using Stacks,implement-queue-using-stacks,Easy,09-stack-and-queue,"Two stacks, amortised cost"
+496,Next Greater Element I,next-greater-element-i,Easy,09-stack-and-queue,Monotonic stack basics
+155,Min Stack,min-stack,Medium,09-stack-and-queue,Store the minimum alongside each value
+150,Evaluate Reverse Polish Notation,evaluate-reverse-polish-notation,Medium,09-stack-and-queue,Operand stack
+739,Daily Temperatures,daily-temperatures,Medium,09-stack-and-queue,Decreasing monotonic stack
+394,Decode String,decode-string,Medium,09-stack-and-queue,Nested state on a stack
+735,Asteroid Collision,asteroid-collision,Medium,09-stack-and-queue,Simulate with a stack
+901,Online Stock Span,online-stock-span,Medium,09-stack-and-queue,Monotonic stack with spans
+84,Largest Rectangle in Histogram,largest-rectangle-in-histogram,Hard,09-stack-and-queue,Previous and next smaller bar
+224,Basic Calculator,basic-calculator,Hard,09-stack-and-queue,Signs and brackets on a stack
+206,Reverse Linked List,reverse-linked-list,Easy,10-linked-list,Iterative and recursive reversal
+21,Merge Two Sorted Lists,merge-two-sorted-lists,Easy,10-linked-list,Dummy head
+141,Linked List Cycle,linked-list-cycle,Easy,10-linked-list,Fast and slow pointers
+876,Middle of the Linked List,middle-of-the-linked-list,Easy,10-linked-list,Fast and slow pointers
+234,Palindrome Linked List,palindrome-linked-list,Easy,10-linked-list,"Find the middle, reverse, compare"
+19,Remove Nth Node From End of List,remove-nth-node-from-end-of-list,Medium,10-linked-list,Two pointers with a gap
+142,Linked List Cycle II,linked-list-cycle-ii,Medium,10-linked-list,Floyd's cycle entry
+143,Reorder List,reorder-list,Medium,10-linked-list,"Middle, reverse, merge"
+2,Add Two Numbers,add-two-numbers,Medium,10-linked-list,Carry handling
+138,Copy List with Random Pointer,copy-list-with-random-pointer,Medium,10-linked-list,Old to new node map
+25,Reverse Nodes in k-Group,reverse-nodes-in-k-group,Hard,10-linked-list,Reverse in segments
+509,Fibonacci Number,fibonacci-number,Easy,11-recursion-and-backtracking,Recursion tree and memoisation
+50,"Pow(x, n)",powx-n,Medium,11-recursion-and-backtracking,Fast exponentiation
+78,Subsets,subsets,Medium,11-recursion-and-backtracking,Include or exclude
+46,Permutations,permutations,Medium,11-recursion-and-backtracking,Used set or in-place swap
+39,Combination Sum,combination-sum,Medium,11-recursion-and-backtracking,Reuse elements with a start index
+90,Subsets II,subsets-ii,Medium,11-recursion-and-backtracking,Skip duplicates after sorting
+17,Letter Combinations of a Phone Number,letter-combinations-of-a-phone-number,Medium,11-recursion-and-backtracking,Build choices by level
+22,Generate Parentheses,generate-parentheses,Medium,11-recursion-and-backtracking,Prune with open and close counts
+131,Palindrome Partitioning,palindrome-partitioning,Medium,11-recursion-and-backtracking,Cut and validate
+79,Word Search,word-search,Medium,11-recursion-and-backtracking,Grid DFS with undo
+51,N-Queens,n-queens,Hard,11-recursion-and-backtracking,Constraint sets for columns and diagonals
+37,Sudoku Solver,sudoku-solver,Hard,11-recursion-and-backtracking,Backtracking with constraint checks
+104,Maximum Depth of Binary Tree,maximum-depth-of-binary-tree,Easy,12-binary-trees,Basic DFS
+226,Invert Binary Tree,invert-binary-tree,Easy,12-binary-trees,Recursive swap
+100,Same Tree,same-tree,Easy,12-binary-trees,Parallel traversal
+101,Symmetric Tree,symmetric-tree,Easy,12-binary-trees,Mirror comparison
+110,Balanced Binary Tree,balanced-binary-tree,Easy,12-binary-trees,Return height and validity together
+543,Diameter of Binary Tree,diameter-of-binary-tree,Easy,12-binary-trees,Update a global while returning depth
+102,Binary Tree Level Order Traversal,binary-tree-level-order-traversal,Medium,12-binary-trees,BFS by level
+199,Binary Tree Right Side View,binary-tree-right-side-view,Medium,12-binary-trees,Last node in each level
+236,Lowest Common Ancestor of a Binary Tree,lowest-common-ancestor-of-a-binary-tree,Medium,12-binary-trees,Post-order return values
+105,Construct Binary Tree from Preorder and Inorder Traversal,construct-binary-tree-from-preorder-and-inorder-traversal,Medium,12-binary-trees,Split by the root index
+437,Path Sum III,path-sum-iii,Medium,12-binary-trees,Prefix sums on a tree
+124,Binary Tree Maximum Path Sum,binary-tree-maximum-path-sum,Hard,12-binary-trees,Gain per subtree
+297,Serialize and Deserialize Binary Tree,serialize-and-deserialize-binary-tree,Hard,12-binary-trees,Encode null nodes
+700,Search in a Binary Search Tree,search-in-a-binary-search-tree,Easy,13-binary-search-trees,Go left or right
+108,Convert Sorted Array to Binary Search Tree,convert-sorted-array-to-binary-search-tree,Easy,13-binary-search-trees,Middle element as root
+98,Validate Binary Search Tree,validate-binary-search-tree,Medium,13-binary-search-trees,Pass down min and max bounds
+230,Kth Smallest Element in a BST,kth-smallest-element-in-a-bst,Medium,13-binary-search-trees,In-order traversal
+235,Lowest Common Ancestor of a Binary Search Tree,lowest-common-ancestor-of-a-binary-search-tree,Medium,13-binary-search-trees,Find the split point
+450,Delete Node in a BST,delete-node-in-a-bst,Medium,13-binary-search-trees,Replace with the in-order successor
+173,Binary Search Tree Iterator,binary-search-tree-iterator,Medium,13-binary-search-trees,Controlled in-order with a stack
+703,Kth Largest Element in a Stream,kth-largest-element-in-a-stream,Easy,14-heap,Min heap of size k
+1046,Last Stone Weight,last-stone-weight,Easy,14-heap,Max heap simulation
+215,Kth Largest Element in an Array,kth-largest-element-in-an-array,Medium,14-heap,Heap or quickselect
+973,K Closest Points to Origin,k-closest-points-to-origin,Medium,14-heap,Heap by distance
+621,Task Scheduler,task-scheduler,Medium,14-heap,Greedy by highest count
+355,Design Twitter,design-twitter,Medium,14-heap,Merge k feeds with a heap
+23,Merge k Sorted Lists,merge-k-sorted-lists,Hard,14-heap,Heap of list heads
+295,Find Median from Data Stream,find-median-from-data-stream,Hard,14-heap,Two heaps
+455,Assign Cookies,assign-cookies,Easy,15-greedy,Sort and match
+860,Lemonade Change,lemonade-change,Easy,15-greedy,Local choice with running state
+55,Jump Game,jump-game,Medium,15-greedy,Furthest reachable index
+45,Jump Game II,jump-game-ii,Medium,15-greedy,Greedy BFS levels
+134,Gas Station,gas-station,Medium,15-greedy,Reset the start on a deficit
+763,Partition Labels,partition-labels,Medium,15-greedy,Last occurrence of each letter
+678,Valid Parenthesis String,valid-parenthesis-string,Medium,15-greedy,Range of possible open counts
+135,Candy,candy,Hard,15-greedy,Two passes
+228,Summary Ranges,summary-ranges,Easy,16-intervals,Group consecutive runs
+56,Merge Intervals,merge-intervals,Medium,16-intervals,Sort by start
+57,Insert Interval,insert-interval,Medium,16-intervals,"Before, overlap, after"
+435,Non-overlapping Intervals,non-overlapping-intervals,Medium,16-intervals,"Sort by end, keep the earliest"
+452,Minimum Number of Arrows to Burst Balloons,minimum-number-of-arrows-to-burst-balloons,Medium,16-intervals,Shared overlap points
+986,Interval List Intersections,interval-list-intersections,Medium,16-intervals,Two pointers on two lists
+1851,Minimum Interval to Include Each Query,minimum-interval-to-include-each-query,Hard,16-intervals,Offline queries with a heap
+136,Single Number,single-number,Easy,17-bit-manipulation,XOR cancels pairs
+191,Number of 1 Bits,number-of-1-bits,Easy,17-bit-manipulation,Clear the lowest set bit
+338,Counting Bits,counting-bits,Easy,17-bit-manipulation,DP on bits
+268,Missing Number,missing-number,Easy,17-bit-manipulation,XOR or sum formula
+190,Reverse Bits,reverse-bits,Easy,17-bit-manipulation,Shift and build
+371,Sum of Two Integers,sum-of-two-integers,Medium,17-bit-manipulation,XOR plus carry
+137,Single Number II,single-number-ii,Medium,17-bit-manipulation,Count bits modulo 3
+733,Flood Fill,flood-fill,Easy,18-graph-traversal,Grid DFS
+200,Number of Islands,number-of-islands,Medium,18-graph-traversal,Connected components in a grid
+695,Max Area of Island,max-area-of-island,Medium,18-graph-traversal,DFS returning a size
+133,Clone Graph,clone-graph,Medium,18-graph-traversal,DFS with a node map
+994,Rotting Oranges,rotting-oranges,Medium,18-graph-traversal,Multi-source BFS
+417,Pacific Atlantic Water Flow,pacific-atlantic-water-flow,Medium,18-graph-traversal,Search inwards from the edges
+130,Surrounded Regions,surrounded-regions,Medium,18-graph-traversal,Mark safe cells from the border
+785,Is Graph Bipartite,is-graph-bipartite,Medium,18-graph-traversal,Two-colouring
+127,Word Ladder,word-ladder,Hard,18-graph-traversal,Shortest path with BFS
+207,Course Schedule,course-schedule,Medium,19-advanced-graphs,Cycle detection
+210,Course Schedule II,course-schedule-ii,Medium,19-advanced-graphs,Kahn's topological order
+547,Number of Provinces,number-of-provinces,Medium,19-advanced-graphs,Union find basics
+684,Redundant Connection,redundant-connection,Medium,19-advanced-graphs,Union find cycle edge
+721,Accounts Merge,accounts-merge,Medium,19-advanced-graphs,Union find on strings
+743,Network Delay Time,network-delay-time,Medium,19-advanced-graphs,Dijkstra
+787,Cheapest Flights Within K Stops,cheapest-flights-within-k-stops,Medium,19-advanced-graphs,Bellman-Ford with k rounds
+1584,Min Cost to Connect All Points,min-cost-to-connect-all-points,Medium,19-advanced-graphs,Minimum spanning tree
+778,Swim in Rising Water,swim-in-rising-water,Hard,19-advanced-graphs,Dijkstra on a grid
+1192,Critical Connections in a Network,critical-connections-in-a-network,Hard,19-advanced-graphs,Tarjan's bridges
+332,Reconstruct Itinerary,reconstruct-itinerary,Hard,19-advanced-graphs,Eulerian path
+208,Implement Trie (Prefix Tree),implement-trie-prefix-tree,Medium,20-trie,Trie basics
+211,Design Add and Search Words Data Structure,design-add-and-search-words-data-structure,Medium,20-trie,Trie with wildcard DFS
+648,Replace Words,replace-words,Medium,20-trie,Shortest prefix lookup
+1268,Search Suggestions System,search-suggestions-system,Medium,20-trie,Prefix search for autocomplete
+212,Word Search II,word-search-ii,Hard,20-trie,Trie with grid backtracking
+70,Climbing Stairs,climbing-stairs,Easy,21-dp-1d,The first recurrence
+746,Min Cost Climbing Stairs,min-cost-climbing-stairs,Easy,21-dp-1d,Cost recurrence
+198,House Robber,house-robber,Medium,21-dp-1d,Take or skip
+213,House Robber II,house-robber-ii,Medium,21-dp-1d,Circular case as two runs
+91,Decode Ways,decode-ways,Medium,21-dp-1d,Count with validity checks
+322,Coin Change,coin-change,Medium,21-dp-1d,"Unbounded knapsack, minimum"
+139,Word Break,word-break,Medium,21-dp-1d,Prefix reachability
+152,Maximum Product Subarray,maximum-product-subarray,Medium,21-dp-1d,Track both max and min
+300,Longest Increasing Subsequence,longest-increasing-subsequence,Medium,21-dp-1d,"O(n^2), then patience sorting"
+416,Partition Equal Subset Sum,partition-equal-subset-sum,Medium,21-dp-1d,0/1 knapsack
+62,Unique Paths,unique-paths,Medium,22-dp-2d,Grid counting
+64,Minimum Path Sum,minimum-path-sum,Medium,22-dp-2d,Grid minimum
+1143,Longest Common Subsequence,longest-common-subsequence,Medium,22-dp-2d,Two-string table
+518,Coin Change II,coin-change-ii,Medium,22-dp-2d,"Unbounded knapsack, counting"
+494,Target Sum,target-sum,Medium,22-dp-2d,Subset sum transformation
+309,Best Time to Buy and Sell Stock with Cooldown,best-time-to-buy-and-sell-stock-with-cooldown,Medium,22-dp-2d,State machine
+221,Maximal Square,maximal-square,Medium,22-dp-2d,Minimum of three neighbours
+97,Interleaving String,interleaving-string,Medium,22-dp-2d,Two-prefix state
+72,Edit Distance,edit-distance,Medium,22-dp-2d,"Insert, delete, replace"
+115,Distinct Subsequences,distinct-subsequences,Hard,22-dp-2d,Count matches
+10,Regular Expression Matching,regular-expression-matching,Hard,22-dp-2d,Pattern state transitions
+329,Longest Increasing Path in a Matrix,longest-increasing-path-in-a-matrix,Hard,23-dp-advanced,Memoised DFS
+312,Burst Balloons,burst-balloons,Hard,23-dp-advanced,"Interval DP, last action first"
+132,Palindrome Partitioning II,palindrome-partitioning-ii,Hard,23-dp-advanced,"Precompute palindromes, then cut"
+188,Best Time to Buy and Sell Stock IV,best-time-to-buy-and-sell-stock-iv,Hard,23-dp-advanced,Transactions as a dimension
+1235,Maximum Profit in Job Scheduling,maximum-profit-in-job-scheduling,Hard,23-dp-advanced,DP with binary search
+847,Shortest Path Visiting All Nodes,shortest-path-visiting-all-nodes,Hard,23-dp-advanced,Bitmask with BFS
+706,Design HashMap,design-hashmap,Easy,24-design,Buckets and collisions
+146,LRU Cache,lru-cache,Medium,24-design,Hash map with a doubly linked list
+380,Insert Delete GetRandom O(1),insert-delete-getrandom-o1,Medium,24-design,Array with an index map
+981,Time Based Key-Value Store,time-based-key-value-store,Medium,24-design,Binary search on timestamps
+1396,Design Underground System,design-underground-system,Medium,24-design,Running aggregates
+729,My Calendar I,my-calendar-i,Medium,24-design,Ordered bookings
+460,LFU Cache,lfu-cache,Hard,24-design,Frequency buckets
+432,All O`one Data Structure,all-oone-data-structure,Hard,24-design,Linked list of count buckets
+307,Range Sum Query - Mutable,range-sum-query-mutable,Medium,25-segment-tree,Segment tree or Fenwick tree
+315,Count of Smaller Numbers After Self,count-of-smaller-numbers-after-self,Hard,25-segment-tree,Fenwick tree or merge sort
+493,Reverse Pairs,reverse-pairs,Hard,25-segment-tree,Merge sort counting
+218,The Skyline Problem,the-skyline-problem,Hard,25-segment-tree,Sweep line with a heap
+175,Combine Two Tables,combine-two-tables,Easy,26-sql,LEFT JOIN
+181,Employees Earning More Than Their Managers,employees-earning-more-than-their-managers,Easy,26-sql,Self join
+182,Duplicate Emails,duplicate-emails,Easy,26-sql,GROUP BY with HAVING
+183,Customers Who Never Order,customers-who-never-order,Easy,26-sql,Anti join
+197,Rising Temperature,rising-temperature,Easy,26-sql,Date comparison
+176,Second Highest Salary,second-highest-salary,Medium,26-sql,Handling nulls and ties
+178,Rank Scores,rank-scores,Medium,26-sql,DENSE_RANK
+180,Consecutive Numbers,consecutive-numbers,Medium,26-sql,LAG and LEAD
+184,Department Highest Salary,department-highest-salary,Medium,26-sql,Maximum per group
+570,Managers with at Least 5 Direct Reports,managers-with-at-least-5-direct-reports,Medium,26-sql,"Aggregate, then join"
+550,Game Play Analysis IV,game-play-analysis-iv,Medium,26-sql,First login with a CTE
+185,Department Top Three Salaries,department-top-three-salaries,Hard,26-sql,Top N per group
+262,Trips and Users,trips-and-users,Hard,26-sql,Conditional aggregation
+601,Human Traffic of Stadium,human-traffic-of-stadium,Hard,26-sql,Gaps and islands
+1523,Count Odd Numbers in an Interval Range,count-odd-numbers-in-an-interval-range,Easy,27-math,Count with a formula
